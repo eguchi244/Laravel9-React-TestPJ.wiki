@@ -56,8 +56,8 @@ PCに下記がインストールと設定がされていること。
 
 1. GitHubよりプロジェクトをダウンロードする
 ```
-$ git clone https://github.com/eguchi244/Laravel9-Vue-TestPJ.git
-$ cd Laravel9-Vue-TestPJ
+$ git clone https://github.com/eguchi244/Laravel9-React-TestPJ.git
+$ cd Laravel9-React-TestPJ
 ```
 2. Dockerをビルドする
 ```
@@ -67,7 +67,7 @@ $ docker-compose up -d
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# cd LaravelVueProject
+root@~# cd LaravelReactProject
 # Composer（PHPパッケージ）をインストールしてVenderフォルダを作成する
 root@~# composer install
 # .env.example ファイルをコピーして .env ファイルを生成する
@@ -93,7 +93,7 @@ APP_PORT=8880
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# cd Laravel9TaskList
+root@~# cd LaravelReactProject
 # キージェネレートする
 root@~# php artisan key:generate
 # PHPコンテナからログアウトする
@@ -103,7 +103,7 @@ root@~# exit
 ```
 # nodeコンテナにログインする
 $ docker-compose exec node /bin/sh
-root@~# cd Laravel9TaskList
+root@~# cd LaravelReactProject
 # 各種loaderをインストールするために npm をビルドする
 root@~# npm install && npm run dev
 # インストールされたJSモジュールを全部消す
