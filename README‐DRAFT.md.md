@@ -6,7 +6,7 @@ LaravelとReact導入トレーニングとして下記のZennの記事で作成�
 [Laravel9とReactをDockerで導入してみよう!](https://zenn.dev/eguchi244_dev/articles/laravel-react-docker-introduction-20230831)
 
 ## 目的＆内容
-LaravelとReactをDockerで環境構築していきます。
+LaravelとReactをDockerで環境構築していきます。  
 この README は Github から環境構築するための手順を記載したものです。
 
 ## システム構成
