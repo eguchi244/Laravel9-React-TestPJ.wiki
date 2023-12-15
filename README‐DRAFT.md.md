@@ -17,6 +17,7 @@ LaravelとReactをDockerで環境構築していきます。
 * PHP ： PHP 8.0.x
 * Nginx ： Nginx latest
 * Node.js ： node 14.18-alpine
+* mail：mailhog latest
 
 【ディレクトリ構成】
 ```
