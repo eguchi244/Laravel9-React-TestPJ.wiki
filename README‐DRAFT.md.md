@@ -1,4 +1,4 @@
-# Laravel9とReactをDockerで導入してみよう!
+# Laravel9_Reactテンプレート
 
 ## 概要
 LaravelとReactをDockerで導入したテンプレートです。  
