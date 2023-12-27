@@ -1,17 +1,19 @@
 # Laravel9とReactをDockerで導入してみよう!
 
 ## 概要
-LaravelとReact導入トレーニングとして下記のZennの記事で作成された環境を構築するためのレポジトリです。   
-具体的な内容は下記のZennの書籍をご覧ください。  
+LaravelとReactをDockerで導入したテンプレートです。  
+下記のZennの記事によって構築されました。具体的な内容は記事を参照してください。   
 [Laravel9とReactをDockerで導入してみよう!](https://zenn.dev/eguchi244_dev/articles/laravel-react-docker-introduction-20230831)
 
 ## 目的＆内容
-LaravelとReactをDockerで環境構築していきます。  
-この README は Github から環境構築するための手順を記載したものです。
+下記のシステム構成でのテンプレートに使用することを目的にしています。    
+この README は Github からローカル環境に構築するための手順です。
 
 ## システム構成
 【システム構成】
-* フレームワーク ： Laravel Framework 9.x.x(LaravelMix)
+* フレームワーク ： Laravel Framework 9.x.x
+* フロントエンドビルドツール ： LaravelMix
+* 認証ライブラリ：laravel/ui
 * データベース ： MYSQL 5.7.36
 * DB管理ツール ： phpMyAdmin latest
 * PHP ： PHP 8.0.x
