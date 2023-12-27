@@ -51,7 +51,7 @@ PCに下記がインストールと設定がされていること。
 
 1. GitHubよりプロジェクトをダウンロードする
 ```
-$ git clone https://github.com/eguchi244/Laravel9-React-TestPJ.git
+$ git clone https://github.com/eguchi244/laravel9-react-build-template.git
 $ cd laravel9-react-build-template
 ```
 2. Dockerをビルドする
@@ -110,6 +110,34 @@ root@~# npm cache clear --force
 # npm(jsモジュール)を再インストールして実行する
 root@~# npm install && npm run dev
 # nodeコンテナからログアウトする
+root@~# exit
+```
+6. migrationを実行する
+```
+# PHPコンテナにログインする
+$ docker-compose exec php bash
+root@~# cd LaravelReactProject
+# migrationを実行する
+root@~# php artisan migrate:fresh
+# PHPコンテナからログアウトする
+root@~# exit
+```
+7. データーベースを確認する
+```
+# DBコンテナにログインする
+$ docker-compose exec db bash
+# MySQLにログインする(.envでアカウントを確認する)
+root@~# mysql -u <ユーザー名> -p --default-character-set=utf8mb4
+Enter password: <DBのパスワードを入力> 
+# DBを確認する
+mysql> show databases;
+# DBを選択する
+mysql> use mysql_test_db;
+# テーブルを確認する
+mysql> SHOW TABLES;
+# MySQLからログアウトする
+mysql>quit
+# DBコンテナからログアウトする
 root@~# exit
 ```
 
