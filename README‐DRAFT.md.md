@@ -23,7 +23,7 @@ LaravelとReactをDockerで導入したテンプレートです。
 
 【ディレクトリ構成】
 ```
-Laravel9-React-TestPJ（ルートディレクトリ）
+laravel9-react-build-template（ルートディレクトリ）
 ├── docker-compose.yml
 ├── docker 
 │   ├── php 
@@ -43,14 +43,6 @@ PCに下記がインストールと設定がされていること。
    * Windows ： WSL2（Ubuntu）, Curl
    * Mac ： HomeBrew
 * Docker, Docker-compose
-* PHP
-  * デフォルトでインストールされる7.x.xでOK（8.0以上推奨）
-  * WSL2の場合は php-domライブラリ, php-mysqlライブラリ もインストールする
-  ```
-  # WindowsでWSL2の場合は下記をインストールしておく
-  # インストールコマンド
-  sudo apt install -y php php-dom php-curl php-mysql
-  ```
 * composer
 * npm 
 
@@ -60,7 +52,7 @@ PCに下記がインストールと設定がされていること。
 1. GitHubよりプロジェクトをダウンロードする
 ```
 $ git clone https://github.com/eguchi244/Laravel9-React-TestPJ.git
-$ cd Laravel9-React-TestPJ
+$ cd laravel9-react-build-template
 ```
 2. Dockerをビルドする
 ```
