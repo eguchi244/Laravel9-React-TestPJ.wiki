@@ -146,6 +146,7 @@ root@~# exit
 ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
 2. phpMyAdmin（DB管理ツール）　の表示を確認する  
 ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
-
+3. mailhog（メーリングライブラリ）　の表示を確認する  
+ブラウザに [http://localhost:8025](http://localhost:8025) でアクセスして表示されればOKです。
 
 以上です。
